@@ -1,4 +1,4 @@
-````markdown
+
 # 🌾 Observatório Brasileiro de Perdas Agroclimáticas
 
 Plataforma Analítica de Engenharia de Dados para Monitoramento de Perdas Agrícolas, Eventos Climáticos e Vulnerabilidade Produtiva no Brasil.
